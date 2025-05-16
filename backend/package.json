@@ -4,13 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "dev": "node --loader ts-node/esm --es-module-specifier-resolution=node src/server.ts",
-  "build": "tsc",
-  "start": "node dist/server.js",
-  "test": "echo \"Error: no test specified\" && exit 1",
-  "deploy": "vercel --prod"
-},
-
+    "dev": "node init && node --loader ts-node/esm --es-module-specifier-resolution=node src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "vercel --prod"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
