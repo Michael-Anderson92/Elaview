@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "start": "node dist/index.js",
-    "dev": "cross-env NODE_ENV=development nodemon --exec tsx src/index.ts",
-    "dev:prod": "cross-env NODE_ENV=production nodemon --exec tsx src/index.ts",
-    "build": "tsc",
-    "build:watch": "tsc --watch",
+    "start": "node init && node dist/index.js",
+    "dev": "node init && cross-env NODE_ENV=development nodemon --exec tsx src/index.ts",
+    "dev:prod": "node init && cross-env NODE_ENV=production nodemon --exec tsx src/index.ts",
+    "build": "node init && tsc",
+    "build:watch": "node init && tsc --watch",
     "type-check": "tsc --noEmit",
     "lint": "eslint src/**/*.ts"
   },
